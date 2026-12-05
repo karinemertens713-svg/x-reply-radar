@@ -1,0 +1,3 @@
+reply_radar_pool.json
+*.tmp
+__pycache__/
